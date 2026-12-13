@@ -173,12 +173,8 @@ try {
         break;
 
       case "tar.gz":
-        await run("tar", ["-xzf", file, "-C", pnpmHome]);
-        await rm(file);
-        break;
-
       case "zip":
-        await run("unzip", ["-q", file, "-d", pnpmHome]);
+        await run("tar", ["-xf", file, "-C", pnpmHome]);
         await rm(file);
         break;
     }

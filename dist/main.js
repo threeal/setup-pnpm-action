@@ -446,19 +446,11 @@ try {
 				break;
 			case "exe": break;
 			case "tar.gz":
+			case "zip":
 				await run("tar", [
-					"-xzf",
+					"-xf",
 					file,
 					"-C",
-					pnpmHome
-				]);
-				await rm(file);
-				break;
-			case "zip":
-				await run("unzip", [
-					"-q",
-					file,
-					"-d",
 					pnpmHome
 				]);
 				await rm(file);
