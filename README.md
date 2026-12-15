@@ -6,7 +6,7 @@ A GitHub Action that downloads and sets up standalone [pnpm](https://pnpm.io/) o
 
 ```yaml
 - name: Setup pnpm
-  uses: threeal/setup-pnpm-action@v2.1.0
+  uses: threeal/setup-pnpm-action@v2.1.1
 ```
 
 ## Inputs
@@ -34,7 +34,7 @@ With either field, if a `pnpm-lock.yaml` next to that `package.json` locks a pnp
 
 ```yaml
 - name: Setup pnpm
-  uses: threeal/setup-pnpm-action@v2.1.0
+  uses: threeal/setup-pnpm-action@v2.1.1
   with:
     version: 12.15.0
 
